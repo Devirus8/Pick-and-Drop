@@ -13,7 +13,7 @@ Route::get('/about', function () {
 });
 
 Route::get('/contact', function () {
-    return view('contact')->name('contact');
+    return view('contact')->name('contact'); //dkldfklskflsk
 });
 
 Route::post('/register', [AuthController::class, 'register'])->name('register');
